@@ -1,0 +1,18 @@
+# Binaries
+warden-gateway
+*.exe
+*.out
+
+# Environment
+.env
+.env.*
+!.env.example
+
+# Node / UI
+ui/node_modules/
+ui/dist/
+ui/.next/
+
+# IDE / OS
+.DS_Store
+Thumbs.db
